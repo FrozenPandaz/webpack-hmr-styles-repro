@@ -1,0 +1,14 @@
+{
+  "name": "webpack-hmr-styles-repro",
+  "private": true,
+  "scripts": {
+    "serve": "webpack-cli serve --mode development"
+  },
+  "devDependencies": {
+    "webpack": "5.105.4",
+    "webpack-cli": "7.0.2",
+    "webpack-dev-server": "5.2.3",
+    "style-loader": "4.0.0",
+    "css-loader": "7.1.4"
+  }
+}
